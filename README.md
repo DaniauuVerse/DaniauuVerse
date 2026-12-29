@@ -21,6 +21,26 @@ I care deeply about software that feels quiet, fast, and trustworthy — no dark
 
 ### Featured Work
 
+#### [哈基米 · Hakimi Theme](https://github.com/DaniauuVerse/hakimi-theme) &nbsp;·&nbsp; `Antigravity` `WebP` `SVG` `Dark & Light`
+
+> 把网上超火的 Gemini 猫娘二创「哈基米」做成 Google Antigravity 深/浅双模式动态主题 · Animated Gemini catgirl Dark & Light UI theme plugin (`1080p` supersampled · `35.7fps` smile blink).
+
+<p align="center">
+  <a href="https://github.com/DaniauuVerse/hakimi-theme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaniauuVerse/hakimi-theme/main/docs/screenshots/preview-dark.jpg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaniauuVerse/hakimi-theme/main/docs/screenshots/preview-light.jpg" />
+      <img alt="哈基米 · Hakimi Theme for Antigravity" src="https://raw.githubusercontent.com/DaniauuVerse/hakimi-theme/main/docs/screenshots/preview-dark.jpg" width="92%" />
+    </picture>
+  </a>
+</p>
+
+- **1080p HD & zero background drift** — Supersampled from 2K with a locked `q=94` master frame; starry sky and Pearl-Dawn marble terrace stay rock-steady while Hakimi breathes, blinks, and sways naturally.
+- **35.7fps variable-FPS smile blink** — 1024px `ISNet-Anime` cutout + 28ms blink burst with bangs occlusion and ruby/amber heterochromia shimmer, packed strictly under Antigravity's `4 MiB` WebP limit.
+- **10-second install & zero telemetry** — One-line PowerShell / Bash installer, pure local static assets, and `prefers-reduced-motion` friendly zero-filter SVG overlays.
+
+<br />
+
 #### [LumiFetch 拾光](https://github.com/zhaoyalan111-ui/lumifetch) &nbsp;·&nbsp; `TypeScript` `Electron` `React` `FFmpeg` `yt-dlp`
 
 > 拾光 LumiFetch — 免费开源 Windows 多平台视频下载与无损音乐管理工具（B站 / 抖音 / 小红书 / YouTube）· Apple/Linear-inspired local video downloader, FFmpeg storyboard & lossless audio studio.
