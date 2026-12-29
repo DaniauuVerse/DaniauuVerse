@@ -21,6 +21,26 @@ I care deeply about software that feels quiet, fast, and trustworthy — no dark
 
 ### Featured Work
 
+#### [PureStart](https://github.com/DaniauuVerse/purestart) &nbsp;·&nbsp; `TypeScript` `Electron` `React` `Windows`
+
+> Windows 开机启动项安全管理、计划任务守护与本地端口/进程一键释放工具 · Apple-inspired, safety-first Windows startup manager, scheduled task guardian, and developer port & process lens.
+
+<p align="center">
+  <a href="https://github.com/DaniauuVerse/purestart">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaniauuVerse/purestart/main/docs/screenshots/01-overview-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaniauuVerse/purestart/main/docs/screenshots/02-overview-light.png" />
+      <img alt="PureStart Overview" src="https://raw.githubusercontent.com/DaniauuVerse/purestart/main/docs/screenshots/01-overview-dark.png" width="92%" />
+    </picture>
+  </a>
+</p>
+
+- **Explainable safety** — Tri-zone risk classification (`Safe` / `Review` / `Locked`) across `HKCU/HKLM Run`, Startup Folders, and Scheduled Tasks with Authenticode signature checks.
+- **Reversible Audit Vault** — Never recklessly deletes registry keys or shortcuts; every pause stores a snapshot or quarantine entry for 1-click restore.
+- **Developer Port & Process Lens** — Search `3000` / `5173` / `8080` listeners instantly, reveal executables in Explorer, and safely free conflicting ports with zero ads or telemetry.
+
+<br />
+
 #### [哈基米 · Hakimi Theme](https://github.com/DaniauuVerse/hakimi-theme) &nbsp;·&nbsp; `Antigravity` `WebP` `SVG` `Dark & Light`
 
 > 把网上超火的 Gemini 猫娘二创「哈基米」做成 Google Antigravity 深/浅双模式动态主题 · Animated Gemini catgirl Dark & Light UI theme plugin (`1080p` supersampled · `35.7fps` smile blink).
